@@ -1,0 +1,10 @@
+pandas
+numpy
+transformers
+torch
+sacrebleu
+tqdm
+pydantic
+pytest
+black
+sentencepiece
